@@ -77,6 +77,16 @@
     "isCompiled": false,
     "mediums": ["image"],
     "addedAt": "2026-11-06T00:00:00.000Z",
+    "retiredAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "black-forest-labs.flux-schnell",
+    "label": "FLUX.1 Schnell",
+    "provider": "black-forest-labs",
+    "modelId": "black-forest-labs/flux-schnell",
+    "isCompiled": false,
+    "mediums": ["image"],
+    "addedAt": "2026-12-08T00:00:00.000Z",
     "retiredAt": null
   }
 ]
