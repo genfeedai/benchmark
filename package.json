@@ -8,6 +8,7 @@
   "license": "AGPL-3.0-only",
   "scripts": {
     "build:index": "bun run scripts/build-index.ts",
+    "deps:update": "bunx npm-check-updates -u --cooldown 3h --reject typescript,@typescript/native && bun install",
     "ladder": "bun run scripts/ladder.ts",
     "validate": "bun run scripts/validate.ts"
   },
